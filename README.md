@@ -41,7 +41,7 @@ These aren't the full manuals — they're carefully selected page spreads and se
 │   ├── installation-guide-sample.pdf # Wall-mount procedure
 │   └── maintenance-sample.pdf        # Cleaning and warranty info
 ├── illustration-examples/
-│   ├── iom-port-diagram.svg        # Sanitized port layout
+│   ├── io-port-diagram.svg        # Sanitized port layout
 │   ├── stand-assembly-diagram.svg  # Exploded view example
 │   └── pbp-window-split.png        # Feature visualization
 ├── samples-overview/
